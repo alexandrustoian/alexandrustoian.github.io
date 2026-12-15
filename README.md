@@ -1,10 +1,8 @@
 # Pauză de joc
 
-Pagina principală a site-ului [pauzadejoc.ro](https://pauzadejoc.ro): lista jocurilor.
+Pagina cu lista jocurilor, la [alexandrustoian.github.io](https://alexandrustoian.github.io).
 
-- `index.html`: pagina de start (un singur fișier, fără build).
-- `CNAME`: domeniul site-ului, `pauzadejoc.ro`.
-- Fiecare joc stă în propriul repository și apare automat la `pauzadejoc.ro/<numele-repository-ului>/`.
-  De exemplu, [country-founder](https://github.com/alexandrustoian/country-founder) e la [pauzadejoc.ro/country-founder/](https://pauzadejoc.ro/country-founder/).
+- `index.html`: pagina (un singur fișier, fără build).
+- Jocul „Găsește țara” ([country-founder](https://github.com/alexandrustoian/country-founder)) stă acum direct pe domeniul [pauzadejoc.ro](https://pauzadejoc.ro).
 
 Un joc nou se adaugă pe pagină copiind blocul `<a class="game" …>` din `index.html`.
